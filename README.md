@@ -79,7 +79,7 @@ python controller.py --pool_root "datasets/Kavsir-seg" --n_shot 5
 ```bibtex
 @article{zhou2026mask,
   title={Mask to Concept: Auto-Promptable SAM3 via Efficient Test-Time Concept Embedding Search for Few-Shot Annotation},
-  author={Zhou, Quan and Zhai, Shaoqing and Chen, Qiang Hu Jia and Li, Qiang and Wang, Zhiwei},
+  author={Zhou, Quan and Zhai, Shaoqing and Hu, Qiang and Chen, Jia and Li, Qiang and Wang, Zhiwei},
   journal={arXiv preprint arXiv:2606.26711},
   year={2026}
 }
