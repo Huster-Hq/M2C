@@ -77,14 +77,17 @@ python controller.py --pool_root "datasets/Kavsir-seg" --n_shot 5
 ## 🖊️ Citation
 
 ```bibtex
-@article{zhou2026mask,
-  title={Mask to Concept: Auto-Promptable SAM3 via Efficient Test-Time Concept Embedding Search for Few-Shot Annotation},
-  author={Zhou, Quan and Zhai, Shaoqing and Hu, Qiang and Chen, Jia and Li, Qiang and Wang, Zhiwei},
-  journal={arXiv preprint arXiv:2606.26711},
-  year={2026}
+@InProceedings{ZhoQua_Mask_MICCAI2026,
+        author = { Zhou, Quan AND Zhai, Shaoqing AND Hu, Qiang AND Chen, Jia AND Li, Qiang AND Wang, Zhiwei},
+        title = { { Mask to Concept: Auto-Promptable SAM3 via Efficient Test-Time Concept Embedding Search for Few-Shot Annotation } },
+        booktitle = {Medical Image Computing and Computer Assisted Intervention -- MICCAI 2026},
+        year = {2026},
+        publisher = {Springer Nature Switzerland},
+        volume = {LNCS 16879},
+        month = {September},
+        page = {371 -- 381}
 }
 ```
-
 ## :dizzy: Acknowledgement
 
 We are grateful to the [Segment Anything Model 3 (SAM3)](https://github.com/facebookresearch/sam3) team for their code and model release.
